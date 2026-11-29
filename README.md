@@ -49,12 +49,12 @@ classDiagram
     Conta <|-- ContaPoupanca
 ```
 
-Conceitos de POO aplicados
+## Conceitos de POO aplicados
 
-Classe abstrata: Conta não pode ser instanciada, pois sacar é um método virtual puro.
-Herança: ContaCorrente e ContaPoupanca herdam atributos e métodos de Conta.
-Polimorfismo: o menu guarda as contas em um vector<Conta*> e chama sacar() e exibirDados(), e cada tipo de conta executa a sua própria versão.
-Destrutor virtual: garante a liberação correta dos objetos destruídos por meio de ponteiros para a classe base.
-dynamic_cast: usado para aplicar juros somente em contas poupança.
+- **Classe abstrata:** `Conta` não pode ser instanciada, pois `sacar()` é um método virtual puro.
+- **Herança:** `ContaCorrente` e `ContaPoupanca` herdam atributos e métodos de `Conta`.
+- **Polimorfismo:** as contas ficam em um `vector<Conta*>`, e cada tipo executa a sua própria versão de `sacar()` e `exibirDados()`.
+- **Destrutor virtual:** garante a destruição correta dos objetos por ponteiros da classe base.
+- **`dynamic_cast`:** aplica juros somente em contas poupança.
 
 DESENVOLVIDO POR JOÃO HENRIQUE SANTOS PEREIRA DO 2º SEMESTRE DE CIÊNCIA DA COMPUTAÇÃO - IFCE TIANGUÁ
