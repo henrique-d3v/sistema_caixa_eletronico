@@ -1,6 +1,6 @@
 # sistema_caixa_eletronico
 
-Sistema de caixa eletrônico em C++ desenvolvido com Programação Orientada a Objetos, usando herança, classes abstratas e polimorfismo. O programa permite cadastrar contas (corrente e poupança), depositar, sacar, consultar saldo e aplicar juros na poupança, tudo por um menu interativo no terminal.
+Sistema de caixa eletrônico em C++ desenvolvido com Programação Orientada a Objetos, usando herança, classes abstratas e polimorfismo. O programa permite cadastrar contas (corrente e poupança), depositar, sacar, consultar saldo e aplicar juros na poupança, tudo por um menu interativo no terminal. Além disso, ele registra o histórico de operações efetuadas em um vetor.
 
 ## Funcionalidades
 
