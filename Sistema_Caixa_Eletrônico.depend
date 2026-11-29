@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1795973259 source:c:\users\henri\onedrive\Área de trabalho\c - code blocks\projetos\sistema_caixa_eletrônico\conta.cpp
+	"conta.h"
+	<iostream>
+
+1795970725 c:\users\henri\onedrive\Área de trabalho\c - code blocks\projetos\sistema_caixa_eletrônico\conta.h
+	<string>
+	<vector>
+
+1795973245 source:c:\users\henri\onedrive\Área de trabalho\c - code blocks\projetos\sistema_caixa_eletrônico\contacorrente.cpp
+	"contaCorrente.h"
+	<iostream>
+
+1795972390 c:\users\henri\onedrive\Área de trabalho\c - code blocks\projetos\sistema_caixa_eletrônico\contacorrente.h
+	"conta.h"
+
+1795973273 source:c:\users\henri\onedrive\Área de trabalho\c - code blocks\projetos\sistema_caixa_eletrônico\poupanca.cpp
+	"poupanca.h"
+	<iostream>
+
+1795972752 c:\users\henri\onedrive\Área de trabalho\c - code blocks\projetos\sistema_caixa_eletrônico\poupanca.h
+	"conta.h"
+
